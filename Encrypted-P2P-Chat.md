@@ -156,7 +156,7 @@ Root Key ─────┬─────> Chain Key 1 ──> Message Key 1
 ## Quick Start
 
 ```bash
-cd PROJECTS/encrypted-p2p-chat
+cd PROJECTS/advanced/encrypted-p2p-chat
 
 # Copy environment file
 cp .env.example .env
@@ -239,4 +239,4 @@ make test
 
 ## Source Code
 
-[View on GitHub](https://github.com/CarterPerez-dev/Cybersecurity-Projects/tree/main/PROJECTS/encrypted-p2p-chat)
+[View on GitHub](https://github.com/CarterPerez-dev/Cybersecurity-Projects/tree/main/PROJECTS/advanced/encrypted-p2p-chat)

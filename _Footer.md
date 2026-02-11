@@ -1,1 +1,1 @@
-*©AngelaMos | [CertGames.com](https://certgames.com) | [CarterPerez-dev](https://github.com/CarterPerez-dev) | 2025*
+*©AngelaMos | [CertGames.com](https://certgames.com) | [CarterPerez-dev](https://github.com/CarterPerez-dev) | 2026*

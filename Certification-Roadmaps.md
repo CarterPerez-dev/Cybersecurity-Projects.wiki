@@ -2,20 +2,22 @@
 
 Role-based certification paths for cybersecurity careers. Each roadmap progresses from entry-level to expert.
 
+> The repository now has a dedicated [ROADMAPS/](https://github.com/CarterPerez-dev/Cybersecurity-Projects/tree/main/ROADMAPS) folder with individual, detailed files for each career path. This wiki page provides a summary.
+
 ## Quick Navigation
 
-| Role | Entry Cert | Target Cert |
-|------|------------|-------------|
-| [SOC Analyst](#soc-analyst) | Security+ | CISSP |
-| [Penetration Tester](#penetration-tester) | Security+ | OSCP/OSEP |
-| [Security Engineer](#security-engineer) | Security+ | CISSP |
-| [Incident Responder](#incident-responder) | Security+ | GCFA/GREM |
-| [Security Architect](#security-architect) | Security+ | CISSP/SABSA |
-| [Cloud Security Engineer](#cloud-security-engineer) | Security+ | CCSP |
-| [GRC Analyst](#grc-analyst) | Security+ | CISA/CRISC |
-| [Threat Intelligence](#threat-intelligence-analyst) | Security+ | GCTI |
-| [Application Security](#application-security) | Security+ | OSWE |
-| [Network Security](#network-security-engineer) | Network+ | CCNP Security |
+| Role | Entry Cert | Target Cert | Details |
+|------|------------|-------------|---------|
+| [SOC Analyst](#soc-analyst) | Security+ | CISSP | [Full Roadmap](https://github.com/CarterPerez-dev/Cybersecurity-Projects/blob/main/ROADMAPS/SOC-ANALYST.md) |
+| [Penetration Tester](#penetration-tester) | Security+ | OSCP/OSEP | [Full Roadmap](https://github.com/CarterPerez-dev/Cybersecurity-Projects/blob/main/ROADMAPS/PENTESTER.md) |
+| [Security Engineer](#security-engineer) | Security+ | CISSP | [Full Roadmap](https://github.com/CarterPerez-dev/Cybersecurity-Projects/blob/main/ROADMAPS/SECURITY-ENGINEER.md) |
+| [Incident Responder](#incident-responder) | Security+ | GCFA/GREM | [Full Roadmap](https://github.com/CarterPerez-dev/Cybersecurity-Projects/blob/main/ROADMAPS/INCIDENT-RESPONDER.md) |
+| [Security Architect](#security-architect) | Security+ | CISSP/SABSA | [Full Roadmap](https://github.com/CarterPerez-dev/Cybersecurity-Projects/blob/main/ROADMAPS/SECURITY-ARCHITECT.md) |
+| [Cloud Security Engineer](#cloud-security-engineer) | Security+ | CCSP | [Full Roadmap](https://github.com/CarterPerez-dev/Cybersecurity-Projects/blob/main/ROADMAPS/CLOUD-SECURITY-ENGINEER.md) |
+| [GRC Analyst](#grc-analyst) | Security+ | CISA/CRISC | [Full Roadmap](https://github.com/CarterPerez-dev/Cybersecurity-Projects/blob/main/ROADMAPS/GRC-ANALYST.md) |
+| [Threat Intelligence](#threat-intelligence-analyst) | Security+ | GCTI | [Full Roadmap](https://github.com/CarterPerez-dev/Cybersecurity-Projects/blob/main/ROADMAPS/THREAT-INTELLIGENCE-ANALYST.md) |
+| [Application Security](#application-security) | Security+ | OSWE | [Full Roadmap](https://github.com/CarterPerez-dev/Cybersecurity-Projects/blob/main/ROADMAPS/APPLICATION-SECURITY.md) |
+| [Network Security](#network-security-engineer) | Network+ | CCNP Security | [Full Roadmap](https://github.com/CarterPerez-dev/Cybersecurity-Projects/blob/main/ROADMAPS/NETWORK-ENGINEER.md) |
 
 ---
 
@@ -234,4 +236,4 @@ Network+ ──> Security+ ──> CCNA ──> CCNP Security ──> CISSP
 
 ---
 
-See the main [README](https://github.com/CarterPerez-dev/Cybersecurity-Projects) for complete certification tables with all links.
+For the most comprehensive and up-to-date version, see the individual roadmap files in the [ROADMAPS/ folder](https://github.com/CarterPerez-dev/Cybersecurity-Projects/tree/main/ROADMAPS).

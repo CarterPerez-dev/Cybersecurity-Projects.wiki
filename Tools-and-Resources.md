@@ -2,6 +2,8 @@
 
 Curated collection of cybersecurity tools, learning platforms, and resources.
 
+> The repository now has a dedicated [RESOURCES/](https://github.com/CarterPerez-dev/Cybersecurity-Projects/tree/main/RESOURCES) folder with expanded, regularly updated content split across multiple files: [TOOLS.md](https://github.com/CarterPerez-dev/Cybersecurity-Projects/blob/main/RESOURCES/TOOLS.md), [COURSES.md](https://github.com/CarterPerez-dev/Cybersecurity-Projects/blob/main/RESOURCES/COURSES.md), [CERTIFICATIONS.md](https://github.com/CarterPerez-dev/Cybersecurity-Projects/blob/main/RESOURCES/CERTIFICATIONS.md), [COMMUNITIES.md](https://github.com/CarterPerez-dev/Cybersecurity-Projects/blob/main/RESOURCES/COMMUNITIES.md), and [FRAMEWORKS.md](https://github.com/CarterPerez-dev/Cybersecurity-Projects/blob/main/RESOURCES/FRAMEWORKS.md). This wiki page provides a summary.
+
 ## Tools by Category
 
 ### Reconnaissance & Scanning
@@ -164,7 +166,9 @@ Curated collection of cybersecurity tools, learning platforms, and resources.
 
 ---
 
-## Reddit Communities
+## Community
+
+### Reddit
 
 | Subreddit | Focus |
 |-----------|-------|
@@ -177,9 +181,7 @@ Curated collection of cybersecurity tools, learning platforms, and resources.
 | [r/RedTeam](https://www.reddit.com/r/RedTeam/) | Offensive security |
 | [r/malware](https://www.reddit.com/r/malware/) | Malware analysis |
 
----
-
-## News & Blogs
+### News & Blogs
 
 | Source | Type |
 |--------|------|
@@ -205,4 +207,4 @@ Curated collection of cybersecurity tools, learning platforms, and resources.
 
 ---
 
-See the main [README](https://github.com/CarterPerez-dev/Cybersecurity-Projects) for complete resource lists.
+For the most comprehensive and up-to-date version, see the [RESOURCES/ folder](https://github.com/CarterPerez-dev/Cybersecurity-Projects/tree/main/RESOURCES) in the repository.

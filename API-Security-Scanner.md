@@ -6,7 +6,7 @@ Enterprise-grade automated API security scanner for vulnerability assessment acr
 
 A full-stack security testing tool that performs deep vulnerability assessment, detecting OWASP API Top 10 flaws through intelligent fuzzing, authentication bypass testing, and comprehensive reporting.
 
-**Status:** Complete | **Difficulty:** Advanced
+**Status:** Complete | **Difficulty:** Intermediate
 
 ## Tech Stack
 
@@ -104,7 +104,7 @@ A full-stack security testing tool that performs deep vulnerability assessment, 
 ## Quick Start
 
 ```bash
-cd PROJECTS/api-security-scanner
+cd PROJECTS/intermediate/api-security-scanner
 
 # Copy environment file
 cp .env.example .env
@@ -189,4 +189,4 @@ make format
 
 ## Source Code
 
-[View on GitHub](https://github.com/CarterPerez-dev/Cybersecurity-Projects/tree/main/PROJECTS/api-security-scanner)
+[View on GitHub](https://github.com/CarterPerez-dev/Cybersecurity-Projects/tree/main/PROJECTS/intermediate/api-security-scanner)
